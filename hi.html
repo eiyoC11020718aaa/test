@@ -1,0 +1,24 @@
+<html lang="zh-CN" <h1>你好再见</h1>
+<p style="width: 400px;height: 50px;background-color: red;display:block;margin-top: 200px;">大家早上好中午好晚上好 gd morning gd
+    noon gd evening</p>
+<input type="button" value="点我试试" onclick="alert('你好！')">
+<p id="output" style="background-color:aquamarine;
+          width:500px;
+          height:100px;
+          margin-top:20px;
+          margin-left:140px;
+          line-height:100px;
+          text-align:center;">
+</p>
+<input type="button" style="margin-left:650px;" value="这里是解方" onclick="toggleText()">
+<script>
+    function toggleText() {
+        let output = document.getElementById("output");
+
+        if (output.innerText === "") {
+            output.innerText = "不是哥们你怎么还在这里";
+        } else {
+            output.innerText = "";
+        }
+    }
+</script>
